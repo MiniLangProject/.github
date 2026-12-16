@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "profile" / "assets"
 OUTPUT = ASSETS / "social-previews"
 BACKGROUND = ASSETS / "social-preview-background.png"
-ORGANIZATION_HERO_SOURCE = ASSETS / "minilang-project-hero-source.png"
+ORGANIZATION_HERO_SOURCE = ASSETS / "minilang-project-hero-v2-source.png"
 WIDTH = 1280
 HEIGHT = 640
 
@@ -17,7 +17,7 @@ PROJECTS = {
     "MiniLangProject": (
         "LANGUAGE ECOSYSTEM",
         "Native. Self-hosted. Practical.",
-        "One language  •  Two compilers  •  Windows & Linux x64",
+        "Classic & Modern syntax  •  Windows, Linux & MinUX",
         ("SELF-HOSTED", "NATIVE X64", "REAL APPLICATIONS"),
     ),
     "MiniLangCompilerML": (
@@ -134,7 +134,7 @@ def build(name: str, data: tuple[str, str, str, tuple[str, ...]]) -> Path:
     """Render one repository preview with exact project text and shared styling."""
 
     if name == "MiniLangProject":
-        target = ASSETS / "minilang-project-hero.jpg"
+        target = ASSETS / "minilang-project-hero-v2.jpg"
         image = Image.open(ORGANIZATION_HERO_SOURCE).convert("RGB")
         image = image.resize((WIDTH, HEIGHT), Image.Resampling.LANCZOS)
         image.save(target, "JPEG", quality=92, optimize=True, progressive=True)
