@@ -7,6 +7,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/MiniLangProject/MiniLangCompilerML/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/MiniLangProject/MiniLangCompilerML?label=latest%20release&color=5b5bd6"></a>
+  <img alt="Platforms: Windows, Linux and MinUX" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20MinUX-4c8bf5">
+  <img alt="Written in MiniLang" src="https://img.shields.io/badge/written%20in-MiniLang-5b5bd6">
+</p>
+
+<p align="center">
   <a href="https://github.com/MiniLangProject/MiniLangCompilerML/releases/latest">Download the compiler</a> ·
   <a href="https://github.com/MiniLangProject/MiniLangCompilerML/blob/main/README-BINARY.md">Installation</a> ·
   <a href="https://github.com/MiniLangProject/MiniLangCompilerML/blob/main/docs/LANGUAGE_REFERENCE.md">Language reference</a> ·
@@ -117,23 +123,47 @@ for package imports and syntax selection.
 
 MiniLang is dynamically typed, with optional type checks, classes, closures and garbage collection.
 The [standard library](https://github.com/MiniLangProject/MiniLangCompilerML/tree/main/std) includes threads, testing, arbitrary-precision integers, TLS and configurable UDP sockets.
-On Windows and Linux, you can also [import compiled MiniLang libraries](https://github.com/MiniLangProject/MiniLangCompilerML/blob/main/docs/NATIVE_LIBRARIES.md) as DLLs or shared objects.
+On Windows and Linux, you can also [import compiled MiniLang libraries](https://github.com/MiniLangProject/MiniLangCompilerML/blob/main/docs/NATIVE_LIBRARIES.md) as DLLs or shared objects, and
+[pack Linux `.so` files](https://github.com/MiniLangProject/MiniLangCompilerML/blob/main/docs/EXECUTABLE_PACKING.md) with `--pack`.
 
 ## Built with MiniLang
+
+These public projects are built with MiniLang.
+
+### Tools
 
 | Project | What you can do |
 | --- | --- |
 | [**MiniIDE**](https://github.com/MiniLangProject/MiniIDE) | Edit, build, test and debug MiniLang projects in a native Windows IDE. |
 | [**MiniDoc**](https://github.com/MiniLangProject/MiniDoc) | Generate HTML, Markdown and dependency graphs from Classic and Modern sources. Browse the [standard library API](https://github.com/MiniLangProject/MiniLangCompilerML/blob/main/docs/api/std/markdown/README.md) for an example. |
+| [**MiniSecureSSHClient**](https://github.com/MiniLangProject/MiniSecureSSHClient) | Connect to servers from a focused Windows SSH client: encrypted SQLite vault, ECDSA key authentication, encrypted session logs and an MCP tool layer that never sees credentials. |
+| [**MiniCodeBridge**](https://github.com/MiniLangProject/MiniCodeBridge) | Reach your local OpenCode and Codex projects and chats through a self-hosted Flask server and a native MiniLang connector, leaving credentials and repositories where they are. |
+
+### Libraries and engines
+
+| Project | What you can do |
+| --- | --- |
 | [**MiniGui**](https://github.com/MiniLangProject/MiniGui) | Describe a desktop interface in `.mson` and handle events in MiniLang on Windows (Win32) and Linux (GTK). |
+| [**MiniPixels**](https://github.com/MiniLangProject/MiniPixels) | Build 2D games with sprites, tilemaps, audio and collision, with optional 3D rendering on Windows and Linux. |
+
+### Servers
+
+| Project | What you can do |
+| --- | --- |
 | [**MiniSQL**](https://github.com/MiniLangProject/MiniSQL) | Run a transactional SQL server with concurrent clients, TLS and replication on Windows and Linux. |
-| [**MiniPixels**](https://github.com/MiniLangProject/MiniPixels) | Build 2D games with sprites, tilemaps, audio and optional 3D rendering on Windows and Linux. |
+
+### Games
+
+| Project | What you can do |
+| --- | --- |
 | [**MiniDoom**](https://github.com/MiniLangProject/MiniDoom) | Switch between software and OpenGL rendering in a multiplayer DOOM engine port for Windows and Linux. |
 | [**MiniQuake**](https://github.com/MiniLangProject/MiniQuake) | Run the Quake engine on Windows and Linux with QuakeC and Protocol 15 support. |
 | [**MiniQuake2**](https://github.com/MiniLangProject/MiniQuake2) | Play Quake II on Windows with a port of the 3.19 engine and `baseq2` game that supports Protocol 34. |
-| [**MiniQuake3**](https://github.com/MiniLangProject/MiniQuake3) | Try the Quake III Arena engine on Windows. The playable preview runs the original game, client and UI bytecode. |
+| [**MiniQuake3**](https://github.com/MiniLangProject/MiniQuake3) | Try the playable preview of the Quake III Arena engine on Windows, which runs the original client, UI and game bytecode. |
 
 For the DOOM and Quake ports, see each repository for the required game data.
+MiniSecureSSHClient and MiniCodeBridge are early, actively developed projects;
+their READMEs describe the current status and limits.
 
 ## Contributing
 
